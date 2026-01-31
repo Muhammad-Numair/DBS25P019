@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TEACHSYNC</RootNamespace>
+    <AssemblyName>TEACHSYNC</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.4.0\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.26.1.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.26.1\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.5.13.4, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.13.4\lib\net461\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.5.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=9.2.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.9.2.0\lib\net48\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.8.0.0\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.8.0.1\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipelines, Version=5.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.5.0.2\lib\net461\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZstdSharp, Version=0.8.0.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZstdSharp.Port.0.8.0\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="admin\AdminHomePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\AdminHomePage.Designer.cs">
+      <DependentUpon>AdminHomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\AdministrativeStaff.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\AdministrativeStaff.Designer.cs">
+      <DependentUpon>AdministrativeStaff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\Admin_fmac.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\Admin_fmac.Designer.cs">
+      <DependentUpon>Admin_fmac.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\Admin_fr.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\Admin_fr.Designer.cs">
+      <DependentUpon>Admin_fr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\Admin_rac.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\Admin_rac.Designer.cs">
+      <DependentUpon>Admin_rac.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\Admin_sap.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\Admin_sap.Designer.cs">
+      <DependentUpon>Admin_sap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteCourse.Designer.cs">
+      <DependentUpon>DeleteCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\CourseAssignment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="head\CourseAssignment.Designer.cs">
+      <DependentUpon>CourseAssignment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditCourse.Designer.cs">
+      <DependentUpon>EditCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\DepartmentHeadHomePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\DepartmentHeadHomePage.Designer.cs">
+      <DependentUpon>DepartmentHeadHomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\FacultyRequests.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\FacultyRequests.Designer.cs">
+      <DependentUpon>FacultyRequests.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\FacultyWorkload.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\FacultyWorkload.Designer.cs">
+      <DependentUpon>FacultyWorkload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\NewCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="admin\NewCourse.Designer.cs">
+      <DependentUpon>NewCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\DepartmentHead.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="head\DepartmentHead.Designer.cs">
+      <DependentUpon>DepartmentHead.cs</DependentUpon>
+    </Compile>
+    <Compile Include="faculty\FacultyMember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="faculty\FacultyMember.Designer.cs">
+      <DependentUpon>FacultyMember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\HeadAdmins.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\HeadAdmins.Designer.cs">
+      <DependentUpon>HeadAdmins.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\NewAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="head\NewAdmin.Designer.cs">
+      <DependentUpon>NewAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\Reports.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\Reports.Designer.cs">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="head\RoomAssignment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="head\RoomAssignment.Designer.cs">
+      <DependentUpon>RoomAssignment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main Page\login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main Page\login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="head\ProjectAssignment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="head\ProjectAssignment.Designer.cs">
+      <DependentUpon>ProjectAssignment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="head\RoomAllocation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="head\RoomAllocation.Designer.cs">
+      <DependentUpon>RoomAllocation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SQLHelper.cs" />
+    <EmbeddedResource Include="admin\AdminHomePage.resx">
+      <DependentUpon>AdminHomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\AdministrativeStaff.resx">
+      <DependentUpon>AdministrativeStaff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\Admin_fmac.resx">
+      <DependentUpon>Admin_fmac.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\Admin_fr.resx">
+      <DependentUpon>Admin_fr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\Admin_rac.resx">
+      <DependentUpon>Admin_rac.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\Admin_sap.resx">
+      <DependentUpon>Admin_sap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteCourse.resx">
+      <DependentUpon>DeleteCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="faculty\FacultyMember.resx">
+      <DependentUpon>FacultyMember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\CourseAssignment.resx">
+      <DependentUpon>CourseAssignment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditCourse.resx">
+      <DependentUpon>EditCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\DepartmentHeadHomePage.resx">
+      <DependentUpon>DepartmentHeadHomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\FacultyRequests.resx">
+      <DependentUpon>FacultyRequests.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\FacultyWorkload.resx">
+      <DependentUpon>FacultyWorkload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\NewCourse.resx">
+      <DependentUpon>NewCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\DepartmentHead.resx">
+      <DependentUpon>DepartmentHead.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\HeadAdmins.resx">
+      <DependentUpon>HeadAdmins.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\NewAdmin.resx">
+      <DependentUpon>NewAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\Reports.resx">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\RoomAssignment.resx">
+      <DependentUpon>RoomAssignment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main Page\login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="head\ProjectAssignment.resx">
+      <DependentUpon>ProjectAssignment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="head\RoomAllocation.resx">
+      <DependentUpon>RoomAllocation.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\AdministrativeStaff.datasource" />
+    <None Include="Properties\DataSources\CourseAssignment.datasource" />
+    <None Include="Properties\DataSources\DeleteCourse.datasource" />
+    <None Include="Properties\DataSources\DepartmentHead.datasource" />
+    <None Include="Properties\DataSources\EditCourse.datasource" />
+    <None Include="Properties\DataSources\FacultyMember.datasource" />
+    <None Include="Properties\DataSources\FacultyWorkload.datasource" />
+    <None Include="Properties\DataSources\login.datasource" />
+    <None Include="Properties\DataSources\NewCourse.datasource" />
+    <None Include="Properties\DataSources\Program.datasource" />
+    <None Include="Properties\DataSources\ProjectAssignment.datasource" />
+    <None Include="Properties\DataSources\resource_allocation.datasource" />
+    <None Include="Properties\DataSources\SQLHelper.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.admin.AdminHomePage.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.admin.Admin_fmac.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.admin.Admin_fr.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.admin.Admin_rac.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.admin.Admin_sap.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.head.DepartmentHeadHomePage.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.head.FacultyRequests.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.head.HeadAdmins.datasource" />
+    <None Include="Properties\DataSources\TEACHSYNC.head.RoomAssignment.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="BL\" />
+    <Folder Include="DL\" />
+    <Folder Include="UI\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

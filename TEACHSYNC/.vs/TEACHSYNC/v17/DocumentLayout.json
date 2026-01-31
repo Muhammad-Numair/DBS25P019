@@ -1,0 +1,80 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|d:\\numair\\uet\\semester 2\\db\\midterm project\\project\\teachsync\\teachsync\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|solutionrelative:teachsync\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\teachsync\\head\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|solutionrelative:teachsync\\head\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\teachsync\\head\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5A5B596-A200-4FC8-9EE6-CFFDBB266AF5}|TEACHSYNC\\TEACHSYNC.csproj|solutionrelative:teachsync\\head\\reports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 192,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\Program.cs",
+              "RelativeDocumentMoniker": "TEACHSYNC\\Program.cs",
+              "ToolTip": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\Program.cs",
+              "RelativeToolTip": "TEACHSYNC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAtwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T17:02:23.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Reports.cs",
+              "DocumentMoniker": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\head\\Reports.cs",
+              "RelativeDocumentMoniker": "TEACHSYNC\\head\\Reports.cs",
+              "ToolTip": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\head\\Reports.cs",
+              "RelativeToolTip": "TEACHSYNC\\head\\Reports.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwC8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T17:24:17.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reports.cs [Design]",
+              "DocumentMoniker": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\head\\Reports.cs",
+              "RelativeDocumentMoniker": "TEACHSYNC\\head\\Reports.cs",
+              "ToolTip": "D:\\NUMAIR\\UET\\SEMESTER 2\\DB\\midterm project\\Project\\TEACHSYNC\\TEACHSYNC\\head\\Reports.cs [Design]",
+              "RelativeToolTip": "TEACHSYNC\\head\\Reports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T17:19:14.373Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

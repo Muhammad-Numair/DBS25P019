@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace TEACHSYNC
+{
+    public partial class DeleteCourse: Form
+    {
+        public DeleteCourse()
+        {
+            InitializeComponent();
+        }
+    }
+}
